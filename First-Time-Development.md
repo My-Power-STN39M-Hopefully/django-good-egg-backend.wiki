@@ -60,15 +60,16 @@ Next, create your local database using PostgreSql
 ## Create local .env file
 
 Create you .env file
-   In your **good_egg_django** folder add a file called: `.env`, inside add this:
+   In your **good_egg_django** folder add a file called: `.env`, first run this in your project root:
+
+```
+touch ./good_egg_django/.env
+```
+Add this to the file:
 
 ```
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
-```
-### NOT IN YOUR PROJECT ROOT! It will not work! 
-```
-/your_good_egg_project_root/good_egg_django/.env
 ```
 
 ## Ensure Database is Up to Date
