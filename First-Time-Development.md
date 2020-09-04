@@ -15,7 +15,7 @@
 
 ## pipenv Installation
 
-2. To manage our dependencies and virtual environments, we use [pipenv](https://pipenv.readthedocs.io/) so make sure you have it installed with 
+2. To manage our dependencies and virtual environments, we use [pipenv](https://pipenv.readthedocs.io/) so make sure you have it installed with:
 ```
 pipenv --version
 ```
@@ -77,7 +77,7 @@ Make sure your database is connected and updated run this:
    ```
 ## Start localhost
 
-7. Now, in the terminal start the Django server by running
+7. Now, in the terminal start the Django server by running:
 
   ```
   python3 manage.py runserver
