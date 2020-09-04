@@ -16,7 +16,9 @@
 ## pipenv Installation
 
 2. To manage our dependencies and virtual environments, we use [pipenv](https://pipenv.readthedocs.io/) so make sure you have it installed with 
-```pipenv --version```
+```
+pipenv --version
+```
 
   If not:
 
