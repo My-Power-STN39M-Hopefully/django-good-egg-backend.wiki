@@ -66,7 +66,7 @@ Create you .env file
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
 ```
-### NOT IN YOUR PROJECT ROOT! IT WILL NOT WORK! 
+### NOT IN YOUR PROJECT ROOT! It will not work! 
 ```
 /your_good_egg_project_root/good_egg_django
 ```
