@@ -44,8 +44,7 @@ Next, create your local database using PostgreSql
 
 * Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
 
-
-  Once Postgres is running, then run the following command from the root directory:
+Once Postgres is running, then run the following command from the root directory:
 
   ```
   $ psql -U postgres -f settings.sql
