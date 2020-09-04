@@ -73,7 +73,6 @@ DATABASE_LOCATION=localhost
 
 ## Ensure Database is Up to Date
 
-Run database migrations
 Make sure your database is connected and updated run this:
 
    ```
@@ -86,6 +85,7 @@ Now, in the terminal start the Django server by running:
   ```
   python3 manage.py runserver
   ```
-## Use Good Egg Backend
+
+## Use Good Egg Backend :)
 
 Finally, navigate to http://localhost:8000. You should see Good Egg landing page 
