@@ -112,4 +112,4 @@ python3 manage.py runserver
 
 ## Use Good Egg Backend :)
 
-Finally, navigate to http://localhost:8000. You should see Good Egg landing page 
+Finally, navigate to http://localhost:8000. You should see Good Egg landing page. 
