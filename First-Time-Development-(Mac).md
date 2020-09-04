@@ -72,6 +72,7 @@ Get a Django SECRET_KEY by going to: https://djecrety.ir/
 Add this to the new file you just created, this data will not be saved to GitHub:
 
 ```
+DEBUG=True
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
 SECRET_KEY=your_generated_key
