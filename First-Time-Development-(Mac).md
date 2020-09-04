@@ -69,6 +69,7 @@ Add this to the new file you just created, this data will not be saved to GitHub
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
 ```
+# Running Good Egg Backend
 
 ## Ensure Database is Up to Date
 
