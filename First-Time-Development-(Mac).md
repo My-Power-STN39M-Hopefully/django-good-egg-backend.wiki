@@ -1,4 +1,4 @@
-# How to setup your Django Application & Virtual Environment
+# Install Needed Dev Tools
 
 ## Python 3 Installation
 
@@ -27,14 +27,6 @@ If not:
 brew install pipenv
 ```
 
-## Start Virtual Environment
-
-Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
-
-```
-pipenv shell
-```
-
 ## Make Sure PostgreSQL is Running
 
 Ensure Postgres is running on your computer type:
@@ -44,6 +36,8 @@ brew services list
 ```
 
 Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`.
+
+# First Time Install
 
 ## Create Local PostgreSQL DB 
 
@@ -70,6 +64,14 @@ SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
 ```
 # Running Good Egg Backend
+
+## Start Virtual Environment
+
+Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
+
+```
+pipenv shell
+```
 
 ## Ensure Database is Up to Date
 
