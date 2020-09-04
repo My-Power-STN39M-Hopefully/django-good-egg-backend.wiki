@@ -29,6 +29,12 @@ brew install pipenv
 
 ## Make Sure PostgreSQL is Running
 
+If postgresql is not installed run:
+
+```
+brew install postgres
+```
+
 Ensure Postgres is running on your computer type:
 
 ```
@@ -67,7 +73,7 @@ DATABASE_LOCATION=localhost
 
 ## Start Virtual Environment
 
-Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
+Activate our virtual environment to ensure every subsequent command will use the good egg virtual environment. Run the following command from the project root:
 
 ```
 pipenv shell
@@ -81,7 +87,7 @@ Make sure your database is connected and updated run this:
 python3 manage.py migrate
 ```
 
-This will update your local database with the current db models
+This will update your local database with the current db models.
 
 ## Start localhost
 
