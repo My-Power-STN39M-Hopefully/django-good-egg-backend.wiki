@@ -26,9 +26,11 @@ pipenv --version
   brew install pipenv
 ```
 
+## Start Virtual Environment
+
 Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
 
-```bash
+```
 pipenv shell
 ```
 
