@@ -68,7 +68,7 @@ DATABASE_LOCATION=localhost
 ```
 ### NOT IN YOUR PROJECT ROOT! IT WILL NOT WORK! 
 ```
-/your_project_root/good_egg_django
+/your_good_egg_project_root/good_egg_django
 ```
 
 ## Ensure Database is Up to Date
