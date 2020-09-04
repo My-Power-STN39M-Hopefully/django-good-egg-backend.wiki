@@ -72,7 +72,7 @@ DEBUG=True
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
 ```
-## Add your a SECRET_KEY
+## Add your SECRET_KEY
 
 Get a Django SECRET_KEY by going to: https://djecrety.ir/
 
