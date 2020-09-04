@@ -8,10 +8,12 @@ Example of use (in repo): `hub browse -- issues`
 ### BALLIN
 If you add this to your ~/.bash_profile
 
-`#Set git to use hub
+```
+#Set git to use hub
 git(){
      command hub "$@"
-}`
+}
+```
 
 Whenever you run the “git” command in your bash it will instead use “hub”.
 
