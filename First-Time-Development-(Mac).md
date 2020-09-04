@@ -28,9 +28,9 @@ pipenv --version
 
 Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
 
-  ```
-   pipenv shell
-  ```
+```bash
+pipenv shell
+```
 
 ## Create Local PostgreSQL DB
 
@@ -38,26 +38,26 @@ Next, create your local database using PostgreSql
 
 - To ensure Postgres is running on your computer type:
 
-   ```bash
-   brew services list
-   ```
+```
+brew services list
+```
 
 * Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
 
 Once Postgres is running, then run the following command from the root directory:
 
-  ```
-  $ psql -U postgres -f settings.sql
-  ```
+```
+$ psql -U postgres -f settings.sql
+```
 
 ## Create local .env file
 
-Create you .env file
-   In your **good_egg_django** folder add a file called: `.env`, first run this in your project root:
+In your **good_egg_django** folder add a file called: `.env`, first run this in your project root:
 
 ```
 touch ./good_egg_django/.env
 ```
+
 Add this to the file:
 
 ```
@@ -69,16 +69,17 @@ DATABASE_LOCATION=localhost
 
 Make sure your database is connected and updated run this:
 
-   ```
-   python3 manage.py migrate
-   ```
+```
+python3 manage.py migrate
+```
+
 ## Start localhost
 
 Now, in the terminal start the Django server by running:
 
-  ```
-  python3 manage.py runserver
-  ```
+```
+python3 manage.py runserver
+```
 
 ## Use Good Egg Backend :)
 
