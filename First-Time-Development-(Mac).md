@@ -65,7 +65,7 @@ touch ./good_egg_django/.env
 
 ## Generate a SECRET_KEY
 
-Get a Django by going to: https://djecrety.ir/
+Get a Django SECRET_KEY by going to: https://djecrety.ir/
 
 ## Add `.env` Params
 
