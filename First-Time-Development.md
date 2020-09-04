@@ -88,4 +88,4 @@ Now, in the terminal start the Django server by running:
   ```
 ## Use Good Egg Backend
 
-Finally, navigate to `localhost:8000`. You should see Good Egg landing page 
+Finally, navigate to http://localhost:8000 You should see Good Egg landing page 
