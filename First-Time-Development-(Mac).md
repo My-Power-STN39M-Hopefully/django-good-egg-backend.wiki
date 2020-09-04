@@ -4,14 +4,15 @@
 
 In your terminal, check the version of Python running on your machine:
 
-  ```
-  python3 -V
-  ```
+```
+python3 -V
+```
 
-  If you are **_not_** on a version of Python that is 3 or greater, then you'd have to install Python3 on your machine. Run the following command from terminal:
-  ```
-  brew install python3
-  ```
+If you are **_not_** on a version of Python that is 3 or greater, then you'd have to install Python3 on your machine. Run the following command from terminal:
+  
+```
+brew install python3
+```
 
 ## pipenv Installation
 
@@ -20,10 +21,10 @@ To manage our dependencies and virtual environments, we use [pipenv](https://pip
 pipenv --version
 ```
 
-  If not:
+If not:
 
-  ```
-  brew install pipenv
+```
+brew install pipenv
 ```
 
 ## Start Virtual Environment
@@ -34,23 +35,25 @@ Activate our virtual environment to ensure every subsequent command will use the
 pipenv shell
 ```
 
-## Create Local PostgreSQL DB
+## Make Sure PostgreSQL is Running
 
-Next, create your local database using PostgreSql 
-
-- To ensure Postgres is running on your computer type:
+Ensure Postgres is running on your computer type:
 
 ```
 brew services list
 ```
 
-* Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
+Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`.
 
-Once Postgres is running, then run the following command from the root directory:
+## Create Local PostgreSQL DB 
+
+Once we know Postgres is running, run the following command from the root directory:
 
 ```
-$ psql -U postgres -f settings.sql
+psql -U postgres -f settings.sql
 ```
+
+This will create a good_egg database and superuser with a password of 'password'. This script should **only** be ran locally. 
 
 ## Create local .env file
 
@@ -60,7 +63,7 @@ In your **good_egg_django** folder add a file called: `.env`, first run this in 
 touch ./good_egg_django/.env
 ```
 
-Add this to the file:
+Add this to the new file you just created, this data will not be saved to GitHub:
 
 ```
 SUPER_USER_PASSWORD=password
@@ -74,6 +77,8 @@ Make sure your database is connected and updated run this:
 ```
 python3 manage.py migrate
 ```
+
+This will update your local database with the current db models
 
 ## Start localhost
 
