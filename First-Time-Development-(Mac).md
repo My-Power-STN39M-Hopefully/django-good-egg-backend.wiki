@@ -63,10 +63,6 @@ In your **good_egg_django** folder add a file called: `.env`, first run this in 
 touch ./good_egg_django/.env
 ```
 
-## Generate a SECRET_KEY
-
-Get a Django SECRET_KEY by going to: https://djecrety.ir/
-
 ## Add `.env` Params
 
 Add this to the new file you just created, this data will not be saved to GitHub:
@@ -75,8 +71,17 @@ Add this to the new file you just created, this data will not be saved to GitHub
 DEBUG=True
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
-SECRET_KEY=your_generated_key
 ```
+## Add your a SECRET_KEY
+
+Get a Django SECRET_KEY by going to: https://djecrety.ir/
+
+Add it to your `.env` file:
+
+```
+SECRET_KEY=[your_generated_key]
+```
+
 # Running Good Egg Backend
 
 ## Start Virtual Environment
