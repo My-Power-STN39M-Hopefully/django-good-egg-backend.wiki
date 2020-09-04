@@ -45,9 +45,19 @@ Postgres will only work if you see a service with a `Name` of postgresql and `St
 
 # First Time Install
 
+## Clone Repo
+First things first, clone down the repo:
+```
+git clone git@github.com:My-Power-STN39M-Hopefully/django-good-egg-backend.git
+```
+Then `cd` into the newly created repo:
+```
+cd django-good-egg-backend
+```
+
 ## Create Local PostgreSQL DB 
 
-Once we know Postgres is running, run the following command from the root directory:
+Assuming Postgres is running [see here if not](https://github.com/My-Power-STN39M-Hopefully/django-good-egg-backend/wiki/First-Time-Development-(Mac)#make-sure-postgresql-is-running), run the following command:
 
 ```
 psql -U postgres -f settings.sql
@@ -86,7 +96,7 @@ SECRET_KEY=[your_generated_key]
 
 ## Start Virtual Environment
 
-Activate our virtual environment to ensure every subsequent command will use the good egg virtual environment. Run the following command from the project root:
+Activate our virtual environment to ensure every subsequent command will use the good egg virtual environment using [pipenv](https://github.com/My-Power-STN39M-Hopefully/django-good-egg-backend/wiki/First-Time-Development-(Mac)#pipenv-installation):
 
 ```
 pipenv shell
@@ -94,7 +104,7 @@ pipenv shell
 
 ## Ensure Database is Up to Date
 
-Make sure your database is connected and updated run this:
+Use [Python3](https://github.com/My-Power-STN39M-Hopefully/django-good-egg-backend/wiki/First-Time-Development-(Mac)#python-3-installation) to make sure your database is connected and updated run this:
 
 ```
 python3 manage.py migrate
