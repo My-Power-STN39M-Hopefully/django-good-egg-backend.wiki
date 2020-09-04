@@ -42,12 +42,6 @@ Next, create your local database using PostgreSql
    brew services list
    ```
 
-- To ensure Postgres is running on your computer, **on Linux** type:
-
-   ```bash
-   service postgresql status
-   ```
-
 (_macOS_) Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
 
 
