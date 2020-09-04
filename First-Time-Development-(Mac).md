@@ -36,13 +36,13 @@ Activate our virtual environment to ensure every subsequent command will use the
 
 Next, create your local database using PostgreSql 
 
-- To ensure Postgres is running on your computer, **on macOS** type:
+- To ensure Postgres is running on your computer type:
 
    ```bash
    brew services list
    ```
 
-(_macOS_) Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
+* Postgres will only work if you see a service with a `Name` of postgresql and `Status` say `started` in green. If it is yellow, try running `brew services restart postgresql`. 
 
 
   Once Postgres is running, then run the following command from the root directory:
