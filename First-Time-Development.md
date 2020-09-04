@@ -2,7 +2,7 @@
 
 ## Python 3 Installation
 
-1. In your terminal, check the version of Python running on your machine:
+In your terminal, check the version of Python running on your machine:
 
   ```
   python3 -V
@@ -15,7 +15,7 @@
 
 ## pipenv Installation
 
-2. To manage our dependencies and virtual environments, we use [pipenv](https://pipenv.readthedocs.io/) so make sure you have it installed with:
+To manage our dependencies and virtual environments, we use [pipenv](https://pipenv.readthedocs.io/) so make sure you have it installed with:
 ```
 pipenv --version
 ```
@@ -26,7 +26,7 @@ pipenv --version
   brew install pipenv
 ```
 
-3. Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
+Activate our virtual environment to ensure every subsequent command will use the virtual environment we created. Run the following command from the project root:
 
   ```
    pipenv shell
@@ -34,7 +34,7 @@ pipenv --version
 
 ## Create Local PostgreSQL DB
 
-4. Next, create your local database using PostgreSql 
+Next, create your local database using PostgreSql 
 
 - To ensure Postgres is running on your computer, **on macOS** type:
 
@@ -59,7 +59,7 @@ pipenv --version
 
 ## Create local .env file
 
-5. Create you .env file
+Create you .env file
    In your good_egg_django folder add a file called: `.env`, inside add this:
 
 ```
@@ -69,7 +69,7 @@ DATABASE_LOCATION=localhost
 
 ## Ensure Database is Up to Date
 
-6. Run database migrations
+Run database migrations
 Make sure your database is connected and updated run this:
 
    ```
@@ -77,11 +77,11 @@ Make sure your database is connected and updated run this:
    ```
 ## Start localhost
 
-7. Now, in the terminal start the Django server by running:
+Now, in the terminal start the Django server by running:
 
   ```
   python3 manage.py runserver
   ```
 ## Use Good Egg Backend
 
-8. Finally, navigate to `localhost:8000`. You should see Good Egg landing page 
+Finally, navigate to `localhost:8000`. You should see Good Egg landing page 
