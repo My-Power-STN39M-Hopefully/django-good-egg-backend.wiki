@@ -1,4 +1,4 @@
-#Rules for Dev
+# Rules for Dev
 1. Only automate what you must.
 2. Only automate what you must!
 
