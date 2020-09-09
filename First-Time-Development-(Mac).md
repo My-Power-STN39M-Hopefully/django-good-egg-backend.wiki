@@ -93,8 +93,10 @@ SECRET_KEY=[your_generated_key]
 ```
 ## Add Super User
 
-In order to access your database you will need a root superuser run:
+In order to access your database you will need a root superuser run, first run any database migrations:
 ```
+python3 manage.py migrate
+
 python3 manage.py createsuperuser
 ```
 Enter prompts for username, email and password, then you will be able to go to [local api login](http://localhost:8000/api-authlogin/) and you will be able to add models to your database for testing.
