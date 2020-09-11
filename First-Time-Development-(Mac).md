@@ -81,12 +81,16 @@ Add this to the new file you just created, this data will not be saved to GitHub
 DEBUG=True
 SUPER_USER_PASSWORD=password
 DATABASE_LOCATION=localhost
+IS_PRODUCTION=False
 LOCALHOST_URL=http://localhost:3000
 PRODUCTION_URL=http://good-egg-reports.com
 DEVELOPMENT_URL=http://dev.good-egg-reports.com
 LOCALHOST_URL_HTTPS=https://localhost:3000
 PRODUCTION_URL_HTTPS=https://good-egg-reports.com
 DEVELOPMENT_URL_HTTPS=https://dev.good-egg-reports.com
+DATABASE_NAME=good_egg
+SUPER_USER_NAME=good_egg_super_user
+DATABASE_PORT=5432
 ```
 ## Add your SECRET_KEY
 
